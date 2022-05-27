@@ -1,6 +1,6 @@
 Bienvenido a Laberinto_!
 
-El objetivo del programa es comprobar si puede resolver un par de laberintos.
+El objetivo del programa es comprobar si puede resolver tres laberintos.
 
 * INICIO DEL PROGRAMA:
 Al ejecutar el programa, se nos muestra el menú de inicio, el cual da opción a elegir entre 4 opciones. Se muestra a continuación:
@@ -9,7 +9,7 @@ Al ejecutar el programa, se nos muestra el menú de inicio, el cual da opción a
 Para elegir una opción simplemente introduzca el numero correspondiente a dicha opción (sin ningun otro simbolo) y presione ENTER.
 
 1. OPCIÓN JUGAR:
-Tras introducir "1" se pedirá al usuario que introduzca el nombre del mapa a jugar. Debe introducirlo como "mapa_X.txt" siendo "X" 1 o 2. Se muestra a continuación:
+Tras introducir "1" se pedirá al usuario que introduzca el nombre del mapa a jugar. Debe introducirlo como "mapa_X.txt" siendo "X" 1, 2 o 3. Se muestra a continuación:
 <img width="335" alt="image" src="https://user-images.githubusercontent.com/80524709/170703269-f3f5c31f-d574-44fe-80ff-403e9d2ff973.png">
 
 Tras introducir cualquiera de los dos mapas, se imprimirá el mapa correspondiente en pantalla, pidiendo al ususario que introduzca en primer lugar unas coordenadas válidas (donde no se encuentre una pared) donde quiere comenzar el laberinto. Las coordenadas están impresas junto con el laberinto. Tras las coordenadas se pedirá la visibilidad con la que se desea jugar y al presionar ENTER se le imprimirá su posición con una "X" en el laberinto, cuyas paredes se representan con "#", los caminos por los que se puede mover el usuario con "G" y las pistas con "!". Tras posicionar al usuario en el laberinto, se pedirá que presione cualqueira de las teclas "W" (arriba), "A" (izquierda), "S" (abajo), o "D" (derecha) para realizar su próximo movimiento:
