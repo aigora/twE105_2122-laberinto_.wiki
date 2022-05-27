@@ -16,6 +16,7 @@ Tras introducir cualquiera de los dos mapas, se imprimirá el mapa correspondien
 <img width="519" alt="image" src="https://user-images.githubusercontent.com/80524709/170705350-45975bde-f034-4f53-9bea-4351b7a79e4a.png">
 
 Si encuentra una pista (!), simplemente camine hasta su posición para obtenerla. Esta pista dará información sobre DONDE esta la salida del laberinto indicando hacia dónde moverse:
+
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/80524709/170705852-718c4ee4-b6f0-43eb-b09b-379458efd85c.png">  
 <img width="294" alt="image" src="https://user-images.githubusercontent.com/80524709/170705951-2ea165d3-33d8-4a02-b14e-7492166b4a31.png">
 
