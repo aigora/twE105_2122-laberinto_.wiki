@@ -20,7 +20,8 @@ Si encuentra una pista (!), simplemente camine hasta su posición para obtenerla
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/80524709/170705852-718c4ee4-b6f0-43eb-b09b-379458efd85c.png">  
 <img width="294" alt="image" src="https://user-images.githubusercontent.com/80524709/170705951-2ea165d3-33d8-4a02-b14e-7492166b4a31.png">
 
-Cuando encuentre la salida del laberinto se le indicará de la siguiente manera:
+Cuando encuentre la salida del laberinto se le indicará de la siguiente manera:             
+
 <img width="256" alt="image" src="https://user-images.githubusercontent.com/80524709/170725681-6790e6e8-5fdc-4cca-b51b-c892b71ba0b2.png">
 
 Al presionar cualquier tecla el usuario saldrá del programa.
