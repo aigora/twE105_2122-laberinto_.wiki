@@ -21,11 +21,16 @@ Si encuentra una pista (!), simplemente camine hasta su posición para obtenerla
 <img width="294" alt="image" src="https://user-images.githubusercontent.com/80524709/170705951-2ea165d3-33d8-4a02-b14e-7492166b4a31.png">
 
 Cuando encuentre la salida del laberinto se le indicará de la siguiente manera:
+<img width="256" alt="image" src="https://user-images.githubusercontent.com/80524709/170725681-6790e6e8-5fdc-4cca-b51b-c892b71ba0b2.png">
+
+Al presionar cualquier tecla el usuario saldrá del programa.
 
 2. OPCIÓN CREDITOS:
 Simplemente se mostrarán los nombres de los componentes del equipo.
 
 3. OPCIÓN TUTORIAL:
+Se mostrarán las siguientes instrucciones:
+<img width="248" alt="image" src="https://user-images.githubusercontent.com/80524709/170726243-1293162f-ab70-4ae3-b2c7-a28e8fec21a4.png">
 
 
 4. OPCIÓN SALIR:
