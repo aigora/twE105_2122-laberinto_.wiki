@@ -22,6 +22,13 @@ Si encuentra una pista (!), simplemente camine hasta su posición para obtenerla
 
 Cuando encuentre la salida del laberinto se le indicará de la siguiente manera:
 
+2. OPCIÓN CREDITOS:
+Simplemente se mostrarán los nombres de los componentes del equipo.
 
+3. OPCIÓN TUTORIAL:
+
+
+4. OPCIÓN SALIR:
+El usuario saldrá del programa.
 
 
